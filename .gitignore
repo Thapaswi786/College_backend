@@ -1,0 +1,9 @@
+node_modules/
+.env
+uploads/photos/*
+uploads/marksheets/*
+uploads/idproofs/*
+!uploads/photos/.gitkeep
+!uploads/marksheets/.gitkeep
+!uploads/idproofs/.gitkeep
+*.log
